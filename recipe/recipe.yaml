@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pyreml
-  version: "0.5.6"
+  version: "0.6.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 1f1e81233d6baa25ea9e5c8a08c95ddbe0319d6ad9a881b423419789f1876bef
+  sha256: 698a5b71d351e76908d83fbf69f9427344e40f692c1d8018057dbbaa65e58379
 
 build:
   number: 0
